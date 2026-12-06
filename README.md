@@ -1,5 +1,7 @@
 This is a homebrew exploit for the Wii Dev Kit menu (known internally as Boot-IRD). Freebird exploits a bug in the enumeration of save data on an SD card in the Boot-IRD menu.
 
+It's best to use a normal (<2GB) SD card for this. Later menu versions support SDHC, but earlier menus can't read SDHC cards and the exploit will not work with them.
+
 Every folder contains 3 thing:
 
     writin dirdy python script
